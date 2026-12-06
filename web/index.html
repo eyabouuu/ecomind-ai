@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EcoMind — Think smarter. Consume less.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path fill="currentColor" d="M20.5 3.5c-8.3.2-14 3.6-14.7 10.6-.1 1.1 0 2.2.3 3.2L3 20.4l1.4 1.1 3.1-3.1c1 .4 2 .6 3.2.5 7-.7 10.3-6.5 9.8-15.4zM9 15.5c2.5-4.2 5.6-6.6 9-7.9-3 2.1-5.7 4.8-7.6 8.3-.5.1-1 .1-1.4-.4z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 2 11.6h2.8V20h5.4v-5.6h3.6V20h5.4v-8.4H22z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><circle cx="8.5" cy="11" r="1.1" fill="currentColor"/><circle cx="12" cy="11" r="1.1" fill="currentColor"/><circle cx="15.5" cy="11" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-bars" viewBox="0 0 24 24"><path fill="currentColor" d="M4 13h4v8H4zm6-9h4v17h-4zm6 5h4v12h-4z"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path fill="currentColor" d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6a.5.5 0 0 0 .1-.6l-2-3.5a.5.5 0 0 0-.6-.2l-2.5 1a7.3 7.3 0 0 0-1.7-1L14.4 2.5a.5.5 0 0 0-.5-.4h-4a.5.5 0 0 0-.5.4L9 5.1a7.3 7.3 0 0 0-1.7 1l-2.5-1a.5.5 0 0 0-.6.2l-2 3.5a.5.5 0 0 0 .1.6L4.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6a.5.5 0 0 0-.1.6l2 3.5c.1.2.4.3.6.2l2.5-1c.5.4 1.1.7 1.7 1l.4 2.6c0 .2.3.4.5.4h4c.3 0 .5-.2.5-.4l.4-2.6c.6-.3 1.2-.6 1.700-1l2.500 1c.2.1.5 0 .6-.2l2-3.500a.5.5 0 0 0-.1-.6zM12 15.500A3.500 3.500 0 1 1 12 8.500a3.500 3.500 0 0 1 0 7z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.500 15.500 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.500C8.500 7 5.500 10.500 5.500 14.500a6.500 6.500 0 0 0 13 0C18.500 10.500 15.500 7 12 2.500z" fill="currentColor"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M13.500 2 4.500 13.500h6L9.500 22l9-11.500h-6z"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round" d="M7 18.500a4.500 4.500 0 0 1-.5-8.970A6 6 0 0 1 18 9.500a4.500 4.500 0 0 1-.5 9z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path fill="currentColor" d="M21.500 2.500 2.500 10l7 2.500 2.500 7zM9.800 12.300l7.200-5.500-5.300 7.500z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-12-2 14"/></symbol>
+    <symbol id="i-sigma" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M18 5H6l6 7-6 7h12"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" d="M9 3h6M10 3v6l-5.500 9.500A1.500 1.500 0 0 0 5.800 21h12.400a1.500 1.500 0 0 0 1.300-2.500L14 9V3M7.500 15h9"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.800"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></g></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zm14 0-3 7a3 3 0 0 0 6 0z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
+    <symbol id="i-waves" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" d="M2 7c2.500-2 4.500-2 7 0s4.500 2 7 0 4-1.500 6-.5M2 12c2.500-2 4.500-2 7 0s4.500 2 7 0 4-1.500 6-.5M2 17c2.500-2 4.500-2 7 0s4.500 2 7 0 4-1.500 6-.5"/></symbol>
+  </defs>
+</svg>
+
+<div class="app">
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="side">
+    <div class="logo">
+      <svg class="logoLeaf"><use href="#i-leaf"/></svg>
+      <div class="logoName">EcoMind</div>
+      <p class="logoTag">Think smarter.<br>Consume less.</p>
+    </div>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#top" class="navItem active" data-go="top"><svg><use href="#i-home"/></svg>Accueil</a>
+      <a href="#ask" class="navItem" data-go="ask"><svg><use href="#i-chat"/></svg>EcoChat</a>
+      <a href="#analytics" class="navItem" data-go="analytics"><svg><use href="#i-bars"/></svg>Analytics</a>
+      <a href="#scale" class="navItem" data-go="scale"><svg><use href="#i-leaf"/></svg>Impact Global</a>
+      <span class="navItem disabled" title="Bientôt disponible"><svg><use href="#i-gear"/></svg>Paramètres</span>
+    </nav>
+
+    <div class="sideFoot">
+      <p>Ensemble pour<br>une IA plus verte <svg class="inl"><use href="#i-leaf"/></svg></p>
+    </div>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <div class="main" id="top">
+    <header class="topbar">
+      <label class="search">
+        <svg><use href="#i-search"/></svg>
+        <input id="quick" type="text" placeholder="Poser une question…" aria-label="Poser une question rapidement" autocomplete="off">
+      </label>
+      <div class="topRight">
+        <span class="online" id="online"><i></i><span id="onlineTxt">Connexion…</span></span>
+        <span class="avatar" aria-hidden="true">EB</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="heroText">
+        <h1>Bienvenue sur <em>EcoMind</em> !</h1>
+        <p>Optimisez vos requêtes IA tout en réduisant votre empreinte environnementale.</p>
+      </div>
+      <div class="globeWrap" aria-hidden="true">
+        <svg class="orbit" viewBox="0 0 620 360"><ellipse cx="310" cy="190" rx="300" ry="95" transform="rotate(-8 310 190)"/></svg>
+        <svg class="globe" viewBox="0 0 300 300">
+          <defs>
+            <radialGradient id="sea" cx="38%" cy="32%" r="75%">
+              <stop offset="0" stop-color="#2c6d93"/><stop offset=".45" stop-color="#143a55"/><stop offset="1" stop-color="#06131f"/>
+            </radialGradient>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset=".82" stop-color="#3ddc84" stop-opacity="0"/><stop offset="1" stop-color="#3ddc84" stop-opacity=".55"/>
+            </radialGradient>
+            <clipPath id="ball"><circle cx="150" cy="150" r="130"/></clipPath>
+          </defs>
+          <circle cx="150" cy="150" r="142" fill="url(#glow)"/>
+          <circle cx="150" cy="150" r="130" fill="url(#sea)"/>
+          <g clip-path="url(#ball)">
+            <!-- Afrique + Europe, stylisées -->
+            <path d="M118 78c14-8 34-8 48 0 10 6 22 6 32 14 6 6 2 14 8 22 6 8 14 12 12 24-2 12-12 18-14 32-2 14-4 28-14 40-8 10-18 16-26 28-6 8-14 4-18-6-6-14-4-30-10-44-4-10-14-16-16-28-2-10 6-16 4-26-2-10-12-14-8-26 2-8 10-18 20-24z" fill="#8a6a3a" opacity=".85"/>
+            <path d="M92 60c10-8 28-12 42-6 6 3 4 10-2 12-10 2-14 8-24 8-8 0-18-6-16-14z" fill="#6f5a34" opacity=".8"/>
+            <g id="lights"></g>
+            <ellipse cx="105" cy="95" rx="120" ry="70" fill="#fff" opacity=".05" transform="rotate(-25 105 95)"/>
+          </g>
+          <circle cx="150" cy="150" r="130" fill="none" stroke="#7fe3ff" stroke-opacity=".25"/>
+        </svg>
+        <svg class="leaf l1"><use href="#i-leaf"/></svg>
+        <svg class="leaf l2"><use href="#i-leaf"/></svg>
+        <svg class="leaf l3"><use href="#i-leaf"/></svg>
+        <svg class="leaf l4"><use href="#i-leaf"/></svg>
+      </div>
+    </section>
+
+    <!-- Statistiques de la dernière réponse -->
+    <section class="stats" aria-label="Économies sur la dernière réponse">
+      <article class="stat water">
+        <svg class="sIcon"><use href="#i-drop"/></svg>
+        <div><strong id="stWater">—</strong><span>d'eau consommée</span></div>
+        <svg class="wave" viewBox="0 0 200 40" preserveAspectRatio="none"><path d="M0 28C25 8 45 8 70 22S120 38 150 20 190 14 200 18"/></svg>
+      </article>
+      <article class="stat energy">
+        <svg class="sIcon"><use href="#i-bolt"/></svg>
+        <div><strong id="stEnergy">—</strong><span>d'énergie</span></div>
+        <svg class="wave" viewBox="0 0 200 40" preserveAspectRatio="none"><path d="M0 24C30 8 50 10 80 22S130 34 160 18 190 12 200 16"/></svg>
+      </article>
+      <article class="stat carbon">
+        <svg class="sIcon"><use href="#i-cloud"/></svg>
+        <div><strong id="stCarbon">—</strong><span>de carbone</span></div>
+        <svg class="wave" viewBox="0 0 200 40" preserveAspectRatio="none"><path d="M0 26C28 10 52 8 76 20S126 36 154 20 188 14 200 16"/></svg>
+      </article>
+      <article class="stat tokens" title="Réponse courte (300 tokens) au lieu de longue (1 500 tokens)">
+        <svg class="sIcon"><use href="#i-leaf"/></svg>
+        <div><strong id="stTokens">−80 %</strong><span>de tokens générés</span></div>
+        <svg class="wave" viewBox="0 0 200 40" preserveAspectRatio="none"><path d="M0 28C26 12 48 10 76 22S128 34 156 18 188 12 200 14"/></svg>
+      </article>
+    </section>
+
+    <div class="grid">
+      <!-- ============ COLONNE GAUCHE ============ -->
+      <div class="col">
+        <section class="card" id="ask">
+          <h2><svg><use href="#i-chat"/></svg>Posez votre question</h2>
+          <div class="askBox">
+            <textarea id="prompt" rows="1" placeholder="Exemple : Explique la photosynthèse…" aria-label="Votre question"></textarea>
+            <button id="go" type="button" aria-label="Envoyer de façon optimisée"><svg><use href="#i-send"/></svg></button>
+          </div>
+          <p id="status" role="status"></p>
+          <div id="clarify" class="clarify" hidden>
+            <p id="clarifyMsg"></p>
+            <div id="clarifyList" class="clarifyList"></div>
+            <button type="button" id="clarifyKeep" class="ghostBtn">Envoyer ma question telle quelle</button>
+          </div>
+          <div class="chips" role="group" aria-label="Domaine, exemples de questions">
+            <button type="button" class="chip" data-domain="code"><svg><use href="#i-code"/></svg>Code</button>
+            <button type="button" class="chip" data-domain="maths"><svg><use href="#i-sigma"/></svg>Maths</button>
+            <button type="button" class="chip" data-domain="science"><svg><use href="#i-flask"/></svg>Science</button>
+            <button type="button" class="chip" data-domain="general"><svg><use href="#i-globe"/></svg>Général</button>
+          </div>
+        </section>
+
+        <section class="card" id="result" hidden>
+          <h2><svg><use href="#i-leaf"/></svg>Réponse</h2>
+          <div id="answer" class="answer"></div>
+          <ul class="tags" id="route"></ul>
+          <div id="climateBox" hidden>
+            <p class="note">Choix du data center selon la météo en direct (moins d'eau = meilleur) :</p>
+            <ul class="climate" id="climate"></ul>
+          </div>
+
+          <table class="impactTable">
+            <thead><tr><th></th><th>Requête standard</th><th>Avec EcoMind</th><th>Économie</th></tr></thead>
+            <tbody>
+              <tr><td>Eau (mL)</td><td id="bWater"></td><td id="eWater"></td><td id="sWater"></td></tr>
+              <tr><td>Carbone (g CO₂e)</td><td id="bCarbon"></td><td id="eCarbon"></td><td id="sCarbon"></td></tr>
+              <tr><td>Énergie (Wh)</td><td id="bEnergy"></td><td id="eEnergy"></td><td id="sEnergy"></td></tr>
+            </tbody>
+          </table>
+          <p id="decomp" class="note"></p>
+          <p id="quality" class="note"></p>
+          <p id="feat" class="note small"></p>
+          <p id="topk" class="note small"></p>
+          <p class="note small">Impact estimé d'après le dataset, pas mesuré en direct. Le facteur météo est une heuristique.</p>
+        </section>
+
+        <div class="duo">
+          <section class="card" id="scale">
+            <div class="cardHead">
+              <h2><svg><use href="#i-bars"/></svg>Impact à grande échelle</h2>
+              <div class="seg" role="tablist" aria-label="Échelle">
+                <button type="button" class="on" data-sc="tn" role="tab" aria-selected="true">Tunisie</button>
+                <button type="button" data-sc="world" role="tab" aria-selected="false">Monde</button>
+              </div>
+            </div>
+            <div class="scaleBody">
+              <svg class="tnMap" id="mapTn" viewBox="0 0 100 140" aria-hidden="true"><path d="M45 2 60 4 68 10 62 22 66 30 60 40 68 52 72 60 66 70 70 80 62 90 58 105 56 125 50 136 44 118 40 100 30 90 26 72 30 58 24 44 28 30 30 18 38 8z"/></svg>
+              <svg class="tnMap hidden" id="mapWorld" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-globe"/></svg>
+              <div class="scaleNum">
+                <strong id="simWater">—</strong>
+                <span>d'eau économisée <b id="scaleWhere">en Tunisie</b></span>
+              </div>
+              <div class="scaleSep"></div>
+              <div class="scaleNum pools">
+                <svg class="waves"><use href="#i-waves"/></svg>
+                <div><strong id="simPools">—</strong><span>piscines olympiques</span></div>
+              </div>
+            </div>
+            <p class="eq"><span id="simPeople">—</span> personnes : eau potable pour un an · <span id="simFlights">—</span> vols transatlantiques évités</p>
+            <div class="assume">
+              <label>Utilisateurs<input id="users" type="number" min="1" value="1000000"></label>
+              <label>Prompts / jour<input id="perDay" type="number" min="1" value="10"></label>
+            </div>
+            <p id="simHint" class="note small">Posez d'abord une question pour calibrer l'économie par prompt. Hypothèses modifiables : à justifier avec une source.</p>
+          </section>
+
+          <section class="card" id="analytics">
+            <h2><svg><use href="#i-scale"/></svg>Comparaison avec une Baseline</h2>
+            <div class="bars" aria-label="Eau consommée par requête">
+              <div class="barCol">
+                <span class="barVal" id="vBase">—</span>
+                <div class="bar base" id="barBase"></div>
+                <span class="barLbl">Baseline<br><small>(LLM Large)</small></span>
+              </div>
+              <div class="barCol">
+                <span class="barVal green" id="vEco">—</span>
+                <div class="bar eco" id="barEco"></div>
+                <span class="barLbl">EcoMind<br><small>(Optimisé)</small></span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ============ COLONNE DROITE ============ -->
+      <div class="col">
+        <section class="card pipe">
+          <h2><svg class="amber"><use href="#i-bolt"/></svg>Notre pipeline intelligent</h2>
+          <ol class="steps" id="steps">
+            <li class="idle" data-step="1"><i></i><div><b>Cache RAG</b><span id="s1">Recherche d'une question similaire (≥ 70 %)</span></div></li>
+            <li class="idle" data-step="2"><i></i><div><b>Clarification</b><span id="s2">Détection des questions trop vagues</span></div></li>
+            <li class="idle" data-step="3"><i></i><div><b>Prompt Optimisation</b><span id="s3">Réponse concise (300 tokens)</span></div></li>
+            <li class="idle" data-step="4"><i></i><div><b>Routage Intelligent</b><span id="s4">Modèle optimal sélectionné</span></div></li>
+          </ol>
+          <div class="ready" id="ready"><svg><use href="#i-check"/></svg><span id="readyTxt">Prêt à répondre !</span></div>
+        </section>
+
+        <section class="card saveCard">
+          <svg class="saveLeaf"><use href="#i-leaf"/></svg>
+          <div>
+            <p>Vous économisez</p>
+            <strong id="saveMl">≈ — mL</strong>
+            <p>d'eau par requête !</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

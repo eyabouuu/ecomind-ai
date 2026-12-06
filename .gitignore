@@ -1,0 +1,5 @@
+backend/.env
+backend/venv/
+__pycache__/
+master_environmental_dataset.csv
+backend/data/rag_cache.json

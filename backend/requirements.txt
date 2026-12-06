@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+httpx
+python-dotenv
+xgboost>=2.0

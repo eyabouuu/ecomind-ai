@@ -1,0 +1,93 @@
+{
+ "features": [
+  "domaine",
+  "sous_domaine",
+  "difficulte",
+  "raisonnement",
+  "effort_raisonnement",
+  "length",
+  "besoin_fiabilite",
+  "urgence",
+  "tokens_entree",
+  "modalite"
+ ],
+ "onehot": {
+  "domaine": [
+   "agent",
+   "code",
+   "general",
+   "image",
+   "long_document",
+   "maths",
+   "science"
+  ],
+  "sous_domaine": [
+   "algo",
+   "aucun",
+   "autre",
+   "connaissance",
+   "instruction",
+   "physique",
+   "scientifique",
+   "simple",
+   "tache_pro",
+   "terminal"
+  ],
+  "modalite": [
+   "image",
+   "texte"
+  ]
+ },
+ "ordinal": {
+  "difficulte": [
+   "facile",
+   "difficile"
+  ],
+  "effort_raisonnement": [
+   "minimal",
+   "low",
+   "medium",
+   "high"
+  ],
+  "length": [
+   "Short",
+   "Medium",
+   "Long",
+   "Extra Long"
+  ]
+ },
+ "binaires": [
+  "raisonnement",
+  "besoin_fiabilite",
+  "urgence"
+ ],
+ "tokens_log1p_mean": 6.209373402692446,
+ "tokens_log1p_scale": 1.9464785031390939,
+ "classes": [
+  "Claude 4.1 Opus",
+  "Claude 4.5 Sonnet",
+  "DeepSeek V3 (Azure)",
+  "DeepSeek V3 (DeepSeek)",
+  "DeepSeek V3.2",
+  "GPT-4.1",
+  "GPT-4.1 mini",
+  "GPT-5 (high)",
+  "GPT-5 (low)",
+  "GPT-5 (medium)",
+  "GPT-5 (minimal)",
+  "GPT-5 mini (high)",
+  "GPT-5 mini (medium)",
+  "GPT-5 mini (minimal)",
+  "GPT-5 nano (minimal)",
+  "Gemini 2.5 Flash (Vertex)",
+  "Gemini 2.5 Pro (AI Studio)",
+  "Grok 3 mini Reasoning (high)",
+  "Grok 3 mini Reasoning (high) Fast",
+  "Kimi K2 Thinking",
+  "Llama 4 Maverick",
+  "o3",
+  "o3-mini",
+  "o4-mini (high)"
+ ],
+ "xgboost_version_export": "3.4.1"
+}

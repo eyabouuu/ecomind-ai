@@ -1,0 +1,5 @@
+# Empêche git de modifier les fichiers de données (fin de ligne CRLF sous Windows)
+*.json -text
+*.csv -text
+*.joblib binary
+*.ubj binary
