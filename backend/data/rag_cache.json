@@ -1,0 +1,38 @@
+[
+ {
+  "prompt": "2*2 c'est combien",
+  "answer": "4.",
+  "ts": 1796535343,
+  "hits": 1,
+  "domaine": "maths",
+  "modele": "Grok 3 mini Reasoning (high)",
+  "groq_id": "openai/gpt-oss-120b",
+  "host": "xAI",
+  "region": "Memphis (Tennessee)",
+  "temperature_c": 20.3
+ },
+ {
+  "prompt": "charle aznavour rets né dna squel année",
+  "answer": "Charles Aznavour, né le 22 mai 1924 à Paris, est décédé le 1  octobre 2021.",
+  "ts": 1796535374,
+  "hits": 0,
+  "domaine": "science",
+  "modele": "Llama 4 Maverick",
+  "groq_id": "openai/gpt-oss-20b",
+  "host": "AWS",
+  "region": "us-east-1 (Virginie)",
+  "temperature_c": 11.5
+ },
+ {
+  "prompt": "completer cette chanson: il faut savoir",
+  "answer": "Il faut savoir que le vent change  \nQuand l’ombre s’étire, qu’on se fane  \nQue les rêves, si l’on les garde,  \nSont des graines que l’on plante  \n\nIl faut savoir que la nuit est claire  \nQuand l’étoile se fait lumière  \nQue les larmes, si on les verse,  \nSont des perles d’une mer  \n\nIl faut savoir que le temps est doux  \nQuand on écoute le cœur qui roucou  \nQue les mains, si on les serre,  \nSont des ponts vers l’univers  \n\nIl faut savoir que l’amour est un feu  \nQui brûle sans jamais se lasser  \nQue l’espoir, si on le chérit,  \nBrille comme un phare qui guide  \n\nIl faut savoir que chaque pas,  \nEst un vers, un nouveau départ  \nQue la vie, si on l’embrasse,  \nEst un poème qui ne s’efface.",
+  "ts": 1796535509,
+  "hits": 1,
+  "domaine": "general",
+  "modele": "Llama 4 Maverick",
+  "groq_id": "openai/gpt-oss-20b",
+  "host": "AWS",
+  "region": "us-east-1 (Virginie)",
+  "temperature_c": 11.5
+ }
+]
