@@ -102,6 +102,11 @@ Reproduire : exécuter `notebook/EcoMind_nettoyage_modelisation.ipynb` (nettoyag
 - Les régions des data centers et l'effet météo sont des **hypothèses**.
 - Cache : seuil de similarité 0,70.
 
+## 🎬 Démonstration & Présentation
+
+* **Vidéo de démonstration :** [Voir la démo vidéo] https://drive.google.com/file/d/1opJl2PzYMTWwY0f_bQwKYGBVempw6Q2c/view?usp=sharing
+
+
 ## 9. Équipe
 MindShift 3.0 — GDSC ENET'Com. *(ajoutez vos noms)*
 
