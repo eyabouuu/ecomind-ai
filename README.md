@@ -109,7 +109,7 @@ Reproduire : exécuter `notebook/EcoMind_nettoyage_modelisation.ipynb` (nettoyag
 
 
 ## 9. Équipe
-MindShift 3.0 — GDSC ENET'Com. *(ajoutez vos noms)*
+MindShift 3.0 — GDSC ENET'Com. Eya Bouabdallah
 
 ## 10. Licence
 MIT — voir [LICENSE](LICENSE).
