@@ -105,6 +105,7 @@ Reproduire : exécuter `notebook/EcoMind_nettoyage_modelisation.ipynb` (nettoyag
 ## 🎬 Démonstration & Présentation
 
 * **Vidéo de démonstration :** [Voir la démo vidéo] https://drive.google.com/file/d/1opJl2PzYMTWwY0f_bQwKYGBVempw6Q2c/view?usp=sharing
+* presneation canva : https://www.canva.com/design/DAHc7XaYOmY/Gs53ftTxaVVZXpmT0UE0og/edit
 
 
 ## 9. Équipe
